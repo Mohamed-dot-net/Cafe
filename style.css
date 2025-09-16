@@ -1,0 +1,101 @@
+@import url("https://fonts.googleapis.com/css2?family=Jomhuria&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Jomhuria&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* body {
+  background-color: #ede4d5;
+} */
+
+.navbar-brand {
+  font-family: "Story Script", sans-serif;
+  font-weight: 400;
+  font-size: 3em;
+  font-style: normal;
+  text-shadow: 0px 2px 3px #151513;
+  cursor: default;
+}
+
+h2 + p {
+  transform: translate(5em, -0.5em);
+  cursor: default;
+}
+
+ul li a,
+h2 + p,
+.head-image {
+  color: white !important;
+  text-shadow: 0px 2px 3px #151513;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* nav {
+  background-color: #ede4d5 !important;
+} */
+
+.form-Search {
+  color: aliceblue !important;
+  border: 1px solid aliceblue;
+  border-bottom-left-radius: 0 !important;
+}
+
+.form-Search::placeholder {
+  color: aliceblue !important;
+}
+
+.form-Search:focus,
+.formSub:focus {
+  box-shadow: none !important;
+  outline: none !important;
+  border: 1px solid #ffc107 !important;
+}
+
+.btn:hover {
+  background-color: aliceblue;
+}
+
+.navbar-toggler {
+  color: rgba(240, 248, 255, 0);
+  background-color: white !important;
+  border: none !important;
+  transform: translateX(1rem);
+}
+
+ul li a:hover {
+  color: #ffc107 !important;
+}
+
+article {
+  padding: 1rem;
+  background-color: white;
+}
+
+.shop,
+.support {
+  background-color: #ede4d5;
+  padding: 2em 0 !important;
+  /* width: 83vw; */
+}
+
+.btnShop:hover {
+  color: #151513 !important;
+  background-color: #ffc107 !important;
+}
+
+.rating-p {
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-size: 1.7rem;
+  font-style: normal;
+}
+
+.card {
+  background-color: #ede4d56c;
+}
